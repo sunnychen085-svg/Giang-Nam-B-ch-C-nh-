@@ -1,0 +1,3381 @@
+[
+  {
+    "nameZh": "《望海潮》",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "任务",
+    "descZh": "众人齐心所画的海图。望之如临碧海，如闻海潮。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/36/mgn3f0y1cz1p7tiolew4ipmz387rmdk.png"
+  },
+  {
+    "nameZh": "艾草",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "采集",
+    "descZh": "可入药，亦可食用。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8e/4lt6xpunk8z0izuzv4e41ykiy59734d.png"
+  },
+  {
+    "nameZh": "八珍馆菜肴",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "招牌菜品",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/39/0bkucus70h2vhhzd8gr91r17qw8cch0.png"
+  },
+  {
+    "nameZh": "白龟",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "白龟据说几千年才会出一只",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/16/bhurvqewhwxfryfrm5jwby8k9tvjgba.png"
+  },
+  {
+    "nameZh": "白醪酒",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/64/lu21bjulf9acrtk9lcpsy8yjlu8aui5.png"
+  },
+  {
+    "nameZh": "白色绸布",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "周游越亲手挑选",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7e/1vmfio96mgdjjhjhoylvdex8a1ovreu.png"
+  },
+  {
+    "nameZh": "白色螺钿材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "上等的螺钿材料，十分珍贵。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/ca/0ljki3e28ku5darwl7oxilmy03fr3t9.png"
+  },
+  {
+    "nameZh": "白色绣球花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "珍稀花卉，只在本地花圃可见。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2d/5gn7hfx5ivjvymr16j5cdafvuna76t3.png"
+  },
+  {
+    "nameZh": "白色珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/75/9rturq1qf36ywljy6zuheray7saaedb.png"
+  },
+  {
+    "nameZh": "白珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "纯天然珍珠，非人工养殖。"
+  },
+  {
+    "nameZh": "百合花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "云裳仙子",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e4/ejposnv4fr1x02c76n22kdsiu6o2deu.png"
+  },
+  {
+    "nameZh": "百年老木",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "十年树木，百年老树木",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e6/ppgoz5x8knmkjnl977iduyqdhv2qp3v.png"
+  },
+  {
+    "nameZh": "柏子仁",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "一味安神的中药",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a5/orb1kftww4iknwi19j3d58qvo08iogq.png"
+  },
+  {
+    "nameZh": "包子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "吃一只，肚子就不饿了。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/dc/rlvkiiggxxth73yzmeuk653wwbjyxnl.png"
+  },
+  {
+    "nameZh": "宝船",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "",
+    "descZh": "一艘去过很多地方的船",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5a/azfzhm0vzf1fh423685t6khrn4rxibf.png"
+  },
+  {
+    "nameZh": "宝库钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": "打开桃花村八珍馆顶楼宝库的神秘钥匙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6f/elrgd409ce93irbrc3yn1ti81yq2rse.png"
+  },
+  {
+    "nameZh": "保证书",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "「我再也不敢了」"
+  },
+  {
+    "nameZh": "杯具",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "不是洗具，是杯具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/56/3ksd5pnqn4nzurdzw4du5t6aw5pbo0z.png"
+  },
+  {
+    "nameZh": "悲欢戏折",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "互动",
+    "descZh": "留白的戏目，用此笔可改写悲欢",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c5/i4p5cvv7oax2q2iogjqy9snbrvc263m.png"
+  },
+  {
+    "nameZh": "笔墨",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "书写文章",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5b/5gjdt7wkeh9kghjpkv5ait0jqnicdj1.png"
+  },
+  {
+    "nameZh": "便宜的浊酒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "最便宜的浊酒",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/dd/hxvnt9q08w9z5jovv9965yergxgtzt8.png"
+  },
+  {
+    "nameZh": "标布",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/66/29ttfo7pow8crwcg6skw1wkhopktfct.png"
+  },
+  {
+    "nameZh": "兵器",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4a/bypcvvjjpe4uspx0048lpiy3iv9ltlp.png"
+  },
+  {
+    "nameZh": "捕蟹竿",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "抓螃蟹喽",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a8/2tvl2zwuw1fwmri03060gsxxs9e7sey.png"
+  },
+  {
+    "nameZh": "不谢的花朵",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "任务",
+    "descZh": "花，有百日红。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/65/oqff1thtf4gmrrdjptlpq0q1mi9mhsl.png"
+  },
+  {
+    "nameZh": "布",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f4/i4xaedmkiucdvs260x6eqsmpe9bxzv5.png"
+  },
+  {
+    "nameZh": "布料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "每个人都有自己喜欢的颜色",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4c/a3kvsh5d6ea7949jdcu06e8nmisj7s1.png"
+  },
+  {
+    "nameZh": "布鞋",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e3/7xpiu0pfq32dcwoskl2vq0zb3p645ju.png"
+  },
+  {
+    "nameZh": "财见贴",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易、互动",
+    "descZh": "日日有见才？日日有财见！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/ff/khrblt899wyunflbqumx6th97fui5zt.png"
+  },
+  {
+    "nameZh": "采金工具",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "粗糙但实用的采金工具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/ad/ou772lesvjsd329v8iio8t6xk5cvrlz.png"
+  },
+  {
+    "nameZh": "菜肴",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9e/67f4sf0lifvy29gcz9o3bpkyt5q7b96.png"
+  },
+  {
+    "nameZh": "残破的松风青衿方",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "松果五颗，……三分，栀子五分，水草五分",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d3/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "残破的幽草白露方",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "……青草，五分琼花，五分栀子花",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b7/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "蚕丝",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6f/n4pe1jm1t09ytlxp1viam9dk663xs2v.png"
+  },
+  {
+    "nameZh": "漕船案文书",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "七年种因，终成今果。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ed/ooqmd8y6ngpstpypqsbhebj5axcdkda.png"
+  },
+  {
+    "nameZh": "漕船的货物",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "运往北方的漕粮和杂货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a9/70ljmjrbqb3f4u7gumichx77mjvtn7k.png"
+  },
+  {
+    "nameZh": "草龟",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "朴实无华却很长寿的龟",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/97/h69zbshx0t4trvjcu0iy8e712csu0b6.png"
+  },
+  {
+    "nameZh": "草绳",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "简单易得，用途广泛",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fd/8jy5vjucafwgktlo8acbmwh39nq6hl4.png"
+  },
+  {
+    "nameZh": "草药",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/55/prwonyky77ey5wgg31n8193iymc2fkl.png"
+  },
+  {
+    "nameZh": "茶具材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "简单的工具，可以做茶具。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ef/9u485m4u8kv2c7awb0vodwwxceruhg4.png"
+  },
+  {
+    "nameZh": "茶香烟熏肉",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "阿花的最爱！"
+  },
+  {
+    "nameZh": "茶叶",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2d/jgejoijqpmxq7mxlacn04rat5pv6mp3.png"
+  },
+  {
+    "nameZh": "茶油",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d6/inseufgtd9vh5l6knfyjrr835p6g92z.png"
+  },
+  {
+    "nameZh": "缠好的月老牌",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "永结同心",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/45/82ocb2yq9l09bu5qm0bwcgnmjibci5m.png"
+  },
+  {
+    "nameZh": "铲子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "你一铲我一铲，花园明天变海岸。"
+  },
+  {
+    "nameZh": "陈家请帖",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "陈员外逢人就发请帖",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5f/eujb3mdk67xi2lr4carzuwzzpq9xf8r.png"
+  },
+  {
+    "nameZh": "陈年春醅酒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": "一坛历经岁月沉淀的酒。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a8/f14j5e11tpnd91iiyg0lao3hbdvkxki.png"
+  },
+  {
+    "nameZh": "成衣",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/89/4femzjd30tv0i0jgs4ce09gdcns3yn2.png"
+  },
+  {
+    "nameZh": "澄心堂纸",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "交易",
+    "descZh": "非常名贵的纸",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6e/1izro24yyun3kcx4dqm321ri0eppcus.png"
+  },
+  {
+    "nameZh": "澄纸",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bf/i24p46j5fefxqs4a3jp3yma1jcspy0r.png"
+  },
+  {
+    "nameZh": "抽芽的种子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "春天总会到来",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4d/4jnmhawoxsscziaklkzmqv9587gp173.png"
+  },
+  {
+    "nameZh": "船舱钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "用来打开船舱的钥匙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b4/it8fwaa2mlp94fa9icmxiwn30exawze.png"
+  },
+  {
+    "nameZh": "春醅酒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "用时间酝酿出味",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/43/1velfs1uzcztcdg2tu6f52a0kwsyinp.png"
+  },
+  {
+    "nameZh": "春意荷包",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "荷包中饱含春色之气息。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/70/n1xvkkjaf1gqppkwiv417gv0ry9z1c8.png"
+  },
+  {
+    "nameZh": "瓷器",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/12/qyrn6ghdjxt1fhay0ny51vs9yvtimvs.png"
+  },
+  {
+    "nameZh": "刺绣",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8e/h8ek90w5sicg4t647jx3l8mv1lg7tku.png"
+  },
+  {
+    "nameZh": "葱",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "喜欢和讨厌它的人都挺多的",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/17/cym52e4zglkoigm1zjm9hsucne6kzoc.png"
+  },
+  {
+    "nameZh": "粗糙的砚台",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "画师需要的砚台。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/be/5ejh04lodua84c2jq4whpl3blgfrd96.png"
+  },
+  {
+    "nameZh": "粗金",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "采集",
+    "descZh": "有很多杂质的粗糙金矿，需要加工处理才能变得值钱。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/de/4cmoiwxdp32ukv5fp39i15ei0stvusl.png"
+  },
+  {
+    "nameZh": "大白菜",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "任务",
+    "descZh": "一颗看似普通却不普通的大白菜",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7d/tfdzthix2wzarrfa14dof4d4veewjvv.png"
+  },
+  {
+    "nameZh": "大门钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "用来打开大门的钥匙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/43/2qkxo7oyaakw3zj4gd4yj6j18s2suou.png"
+  },
+  {
+    "nameZh": "大漆",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "使用时请不要触碰到皮肤",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/89/a7i4zer7gvapon20lluhvetoqs2p178.png"
+  },
+  {
+    "nameZh": "大水袋",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "里面装着满满当当的艾草茶。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/19/a3uxko4x9m5ir0g7cu9kfuyzzhs06ix.png"
+  },
+  {
+    "nameZh": "大蒜",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "炒菜调味的佳品",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/68/bm8ii0mvdaxchl41e57jmhk71uov2um.png"
+  },
+  {
+    "nameZh": "大珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "宝箱里找到的大珍珠，给唐三吧。"
+  },
+  {
+    "nameZh": "大众菜谱",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "写给从未下过厨房的人，作者未知。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/22/mtig01xf7lbwu8evhwluox8ajtttzal.png"
+  },
+  {
+    "nameZh": "丹丸",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8c/cb9ib08tj20cp1m5pi6teo7x4gzhwas.png"
+  },
+  {
+    "nameZh": "淡水",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "出海时，这是比黄金更珍贵的资源。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c4/axqok4glvmdda31odox23i1kpbraeys.png"
+  },
+  {
+    "nameZh": "淡竹",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "上等的篾用竹种",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/62/g0a55a4f3vshgngjfj01i1xdfofhtx7.png"
+  },
+  {
+    "nameZh": "地火明夷卦",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "阴盛阳衰",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/95/bcvsfa4b62p7ryljxb5esdxnmiuc7ol.png"
+  },
+  {
+    "nameZh": "灯笼颜料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "想要什么颜色的灯笼就涂什么颜色"
+  },
+  {
+    "nameZh": "第二包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e5/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "第六包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7f/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "第三包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b5/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "第四包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9d/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "第五包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/29/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "第一包泻药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "丁记南北行让你拥有甲等好货",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3c/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "凋亡的花朵",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "任务",
+    "descZh": "「落红不是无情物，化作春泥更护花。」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ef/r60dlh63hny7u55jremcdbu9q5xo9n1.png"
+  },
+  {
+    "nameZh": "钓月神竿",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "交易",
+    "descZh": "又称「万能钓」，有了它，保证你的钓技突飞猛进！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/42/86iqpv6z5d5ic239ualrt8j956qlzq9.png"
+  },
+  {
+    "nameZh": "冬瓜虾仁汤",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "一道鲜美的家常菜，缀以小葱最妙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c6/egkjutcy6mabqq1hpuw64i2st626ve8.png"
+  },
+  {
+    "nameZh": "董其昌画作",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "可以看出这些年董其昌画功的精进！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c2/18zr16yyp1s99rv5ppocziog38wtjth.png"
+  },
+  {
+    "nameZh": "董其昌金簪",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "董其昌从中看到了相思。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/64/cito8hx6qskw3crm5m9z8n8b6an1ehv.png"
+  },
+  {
+    "nameZh": "斗笠",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/0e/l4ekhekpzoejoa3l72tibz2j7jb95lh.png"
+  },
+  {
+    "nameZh": "豆腐干",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "巧手桃桃精心制作的豆腐干，老远就能闻到香味。"
+  },
+  {
+    "nameZh": "杜鹃花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "据说是子规鸟啼血染红的",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1b/nzeebdi2y7gi3fj604yftkmk09vxghb.png"
+  },
+  {
+    "nameZh": "炖肉歌",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "苏东坡的打油诗，秦南归的菜谱。"
+  },
+  {
+    "nameZh": "发簪",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/dd/2k4udyhe6b2u5q8kghcnecyv7wophzm.png"
+  },
+  {
+    "nameZh": "芳香果子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "芳香的果子",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e9/pqa9uv5i2c9lzhr9p9m89lkn2rfrt6o.png"
+  },
+  {
+    "nameZh": "飞泉绿",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "非常漂亮的颜料，用于祭祀女娲的用品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bb/7pxjmawso95bmyflgal3d3335cvmwnw.png"
+  },
+  {
+    "nameZh": "肥美的鱼饵",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易、采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8b/4tej4ez636pxu1wmwfymtwwt2e12u33.png"
+  },
+  {
+    "nameZh": "废料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "废了，废了。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b2/t8po3o1l3i8zo628iioleg9q79ko980.png"
+  },
+  {
+    "nameZh": "废弃布料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "可用来制作猫猫头套"
+  },
+  {
+    "nameZh": "风流鬼自画像",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "无限放大五官优点的自画像"
+  },
+  {
+    "nameZh": "风筝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "不知是谁扎的纸鸢，宜趁着春风放飞",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b9/72p2moxdnpjfjym2vdubvxhw62ju4ok.png"
+  },
+  {
+    "nameZh": "枫叶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "有诗为证，是比二月花更红的叶子",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f9/5pzjaygumdchtyjzrjl7y1nm7gp8jbl.png"
+  },
+  {
+    "nameZh": "凤仙花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "让蛇闻风丧胆的花",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b1/9b05b759wm4ub3x7x4v8g7akibnju72.png"
+  },
+  {
+    "nameZh": "缝好的手帕",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": ""
+  },
+  {
+    "nameZh": "缝针",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "可用来缝制衣物"
+  },
+  {
+    "nameZh": "佛经",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "从佛塔里流出的物品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/99/tt8buk9qvdv9gu5348x27h6upkr0ar5.png"
+  },
+  {
+    "nameZh": "佛香",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "礼敬三宝",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/69/o3894l49tw2797xs1o2d361xeykxu40.png"
+  },
+  {
+    "nameZh": "佛珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "从佛塔里流出的物品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a4/9hmj3s5mmvlamsfreptysvj3sks59wv.png"
+  },
+  {
+    "nameZh": "幞头",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8e/5q0whpms5uxgqksqqb1j5mq8bqitnn8.png"
+  },
+  {
+    "nameZh": "腐乳",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3f/rdkhlkahrpav6xw0ikptn7zlso5pnnx.png"
+  },
+  {
+    "nameZh": "干净的碗筷",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "洗得干干净净，大家才不会生病。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7e/m4kz9v2ac0v18xqjoyur0rvb0s0a91p.png"
+  },
+  {
+    "nameZh": "葛花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "一种常见于灌木丛的野花，可入药，可解酒。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6b/635xxpc4acfzviu05ecx4iyzue9h5sf.png"
+  },
+  {
+    "nameZh": "公主的请帖",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": ""
+  },
+  {
+    "nameZh": "刮刀",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "看起来有些年头了",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/dd/ic9vdg5ysiuip8s4sm2k6zhe9ehp6xp.png"
+  },
+  {
+    "nameZh": "锅铲",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "锅铲，可用于炒菜。"
+  },
+  {
+    "nameZh": "海产",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "大海的馈赠",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/27/p4mz3tii7f9lwtlihbvsb6zu359j30b.png"
+  },
+  {
+    "nameZh": "海胆",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "满身的刺是伪装，也是自我保护。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/74/ivt34h5qoi7rezc0o7myblyyqcj31he.png"
+  },
+  {
+    "nameZh": "海岛栀子花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "清香可爱的小白花。能生长在海岛上，一定被照顾得很好。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c6/i717h9uoagmqy5iqjhxbbaqiq5y4laa.png"
+  },
+  {
+    "nameZh": "海棠花饼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "依照秦家秘方制成的花饼",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/51/0bkucus70h2vhhzd8gr91r17qw8cch0.png"
+  },
+  {
+    "nameZh": "海月壳",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4a/5gsxs26ig0rf7e0cs77xwtu296pm5i7.png"
+  },
+  {
+    "nameZh": "海藻",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "随波摇摆，凉拌佳品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/59/5gg2l971c5m81gnmdzxwqa8eul8p76d.png"
+  },
+  {
+    "nameZh": "好吃果子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "好吃就多吃一点",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2c/4j6v3x7y5f9gatxzz44klzlo6b7zs1m.png"
+  },
+  {
+    "nameZh": "合欢花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "一味安神的中药",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e8/trr69xaagcxeaxxtbjgp0rnak4oqipv.png"
+  },
+  {
+    "nameZh": "合欢花瓣",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "结心缠万缕，结缕几千回。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9a/03eau7tdx2i3qqwt03i86471z7bjp8l.png"
+  },
+  {
+    "nameZh": "河虾",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "一种肉质鲜嫩的淡水虾",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fd/rk0ty9x7t2ysreeks9d4t97ljdtpnux.png"
+  },
+  {
+    "nameZh": "荷包",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "主要是用来传情的",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/81/rzvgt6543rcknmk1cuiu5l39z15lbfk.png"
+  },
+  {
+    "nameZh": "荷花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "出淤泥而不染",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6d/lzeb87ilkqsawx8jyri7x1tccqvlkrf.png"
+  },
+  {
+    "nameZh": "荷花香囊",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "隐隐有荷香传来",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3b/6amn091dnd152qmhqtr9tqrvej9m4a4.png"
+  },
+  {
+    "nameZh": "荷叶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "可煮粥，可遮雨",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d9/31w8iaylddczebf1v8gm6y5pb85jm11.png"
+  },
+  {
+    "nameZh": "荷叶纹木牌",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "「相国井」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/84/sjo9v53kq0l0vn7kur1muyj7jckqjjv.png"
+  },
+  {
+    "nameZh": "鹤顶红",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "越美丽的东西越危险。"
+  },
+  {
+    "nameZh": "黑核棉",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/01/4ln0ojqdc89i1s62fv58mt4kuplvfjk.png"
+  },
+  {
+    "nameZh": "红碧桃花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "美丽的桃花",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/05/obmsin2w0lg2bf2k8h3w6coifceftfc.png"
+  },
+  {
+    "nameZh": "红碧桃树苗",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一年生苗，种下来来年就能开桃花",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f0/0rqgobnfmou124ocfwsredthp5kzcsw.png"
+  },
+  {
+    "nameZh": "红丹",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "鲜红色粉末，可制正丹纸。"
+  },
+  {
+    "nameZh": "红色螺钿材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "上等的螺钿材料，十分珍贵。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d9/5wqn9fc6263p31x98rxqf73zff6qktk.png"
+  },
+  {
+    "nameZh": "红色牵牛花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "用来装饰民宅的新禧，最合适不过了。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/ba/5o9jlgc6togfj0wummbad91t24sflkn.png"
+  },
+  {
+    "nameZh": "红色绣球花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "用来装饰民宅的新禧，最合适不过了。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a9/5wfjq9p9nd0ka41hgx3bnwtojj96nsz.png"
+  },
+  {
+    "nameZh": "红色珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d3/dzq6clhau5ehhoyv6wnnsbqphkmfx6u.png"
+  },
+  {
+    "nameZh": "红线",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "缘分红线牵",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6f/gc29f3o9mecofmgwgb9xrapf8s0pvt3.png"
+  },
+  {
+    "nameZh": "胡服",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4e/eyckeg2s0412fgxbtv2r85y03guzzus.png"
+  },
+  {
+    "nameZh": "湖笔",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "文房四宝，湖笔首要。"
+  },
+  {
+    "nameZh": "虎跑泉水",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一汪万古常青水",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/49/8xnfghycaxs9f76bu83r392pyq1p7ga.png"
+  },
+  {
+    "nameZh": "花苗",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "期待开花的模样",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/40/tfcl6in34n8kmssm6xac3fqp77r0fjd.png"
+  },
+  {
+    "nameZh": "花瓶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "一只没有水也没有花的花瓶",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8c/q4g6lneig7j7ux6zfkh34d7s7cdau4n.png"
+  },
+  {
+    "nameZh": "花园铲子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "你一铲，我一铲，花园明天变海岸。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bb/18yd9mdsjqzova07fo4un4dtlfd8we0.png"
+  },
+  {
+    "nameZh": "花簪",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/80/sojp86v4xlndbw5ushqcp8q8tna0hv2.png"
+  },
+  {
+    "nameZh": "华丽的鸡毛",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "好看的鸡尾羽。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/83/h7n35d6qjilrw4xkik0g3p50nvh53u8.png"
+  },
+  {
+    "nameZh": "黄色螺钿材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "上等的螺钿材料，十分珍贵。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bf/juvrq1atm8pry9k1l9jg393pnjekbfu.png"
+  },
+  {
+    "nameZh": "黄色珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8d/244uhegptya8b4zl8dhnjahznugz011.png"
+  },
+  {
+    "nameZh": "黄鼠狼毛",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "黄鼠狼尾毛做的笔，笔触细腻。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/01/sazz8nqqj25ht9eckobl42xnl9wdomk.png"
+  },
+  {
+    "nameZh": "徽墨",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/98/1oo8yj3dahp2hkrbdxiy604xguu93nk.png"
+  },
+  {
+    "nameZh": "茴香豆",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1d/0f56etn9gt0vmegx3ck34d1tmvln5bu.png"
+  },
+  {
+    "nameZh": "会客园钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "打开会客园大门的钥匙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/ce/2qkxo7oyaakw3zj4gd4yj6j18s2suou.png"
+  },
+  {
+    "nameZh": "绘制完的绸布",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "任务",
+    "descZh": "上面有采自天然花卉的色彩",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f5/a7u325omtjusfw00ky1l8c1561yjuj7.png"
+  },
+  {
+    "nameZh": "活鱼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "吃鱼一定要吃活的",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a9/12g4cqrnacs3s0haj23mg89bf029pa5.png"
+  },
+  {
+    "nameZh": "火把",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "最简易的照明工具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/71/0uwp79g0r4e8qmm9kwpemn7yoim4gf5.png"
+  },
+  {
+    "nameZh": "火水未济卦",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "安分守己，不可妄动。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d6/43c3tan4fyp0egcyqu5oszb7obai3mi.png"
+  },
+  {
+    "nameZh": "火药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/ff/9juhbmbnwm3nna8oypdnt8owwj6vnf0.png"
+  },
+  {
+    "nameZh": "火药配方",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "任务",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/02/8aio43smpnkgon6fy7xsjzie92ldad7.png"
+  },
+  {
+    "nameZh": "鸡毛笔",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "鸡羽做的毛笔",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/32/38j1y6rqr0e2x2xnzzy27goengvfzpq.png"
+  },
+  {
+    "nameZh": "鸡血石",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "一块鲜红似鸡血的辰砂"
+  },
+  {
+    "nameZh": "几件衣物",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "洗得干干净净的衣服"
+  },
+  {
+    "nameZh": "加饭酒",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/af/r9of1ki2qr66l6fftgsef3jmzdo5drc.png"
+  },
+  {
+    "nameZh": "加工工具",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "加工金子的专用工具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3e/lj650785iay4vth1qviost47wrqypvj.png"
+  },
+  {
+    "nameZh": "迦叶币",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "拈花微笑",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1e/ma3m1ywsdux10pz2hg2es1sies098b9.png"
+  },
+  {
+    "nameZh": "家门钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "任务",
+    "descZh": "卫寻彩和周游越家门的钥匙",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/df/2qkxo7oyaakw3zj4gd4yj6j18s2suou.png"
+  },
+  {
+    "nameZh": "甲酒",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/37/jp3bhudctwigm03r0mrag4u4ywob0u6.png"
+  },
+  {
+    "nameZh": "假夜明珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "几乎可以以假乱真"
+  },
+  {
+    "nameZh": "嫁衣",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "桃花灼灼，宜室宜家",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4f/ed22hosrwz0hb4synrxhoexkpf48b7w.png"
+  },
+  {
+    "nameZh": "嫁衣布料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "上好的红锦布",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c6/eikoya5vg2eth1pe94avgd702pxcljk.png"
+  },
+  {
+    "nameZh": "简易的颜料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "为文徵明制作的简易颜料",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/17/lb1a6ldxj2epqsnjcsd9tx4swizb1es.png"
+  },
+  {
+    "nameZh": "简易建材",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "修造必备",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7f/d3dpyuswaciadst76j7a29a2swwu9q0.png"
+  },
+  {
+    "nameZh": "简易毛笔",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "勉强凑合着用",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e0/h9lm764cwnr333mn0tzs8saf026lfkb.png"
+  },
+  {
+    "nameZh": "毽子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "一种用鸡毛做的抛足戏具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/00/1kinqwl4jq2xm3ktyc7v8rpeutkhysx.png"
+  },
+  {
+    "nameZh": "绛紫颜料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "绛紫，又形容女子的坚韧和倔强。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9f/ixbducha1asat39q428p2jcsdkoqd1i.png"
+  },
+  {
+    "nameZh": "酱油",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ed/09jh0ow73oe77cxdysnwtvgrihx0upl.png"
+  },
+  {
+    "nameZh": "结实的麻绳",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "粗壮结实的麻绳。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/94/k6356qhjs0sq9192n5jdz15wbqt8pvi.png"
+  },
+  {
+    "nameZh": "金灿灿的钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "闪着金光的钥匙！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/78/dqeo9v1ndrjx1a872eb2q3h90quuzc0.png"
+  },
+  {
+    "nameZh": "金花笺",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "一种描绘有金花的书笺",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/00/2urnnxossmhto6l8qyg5oykj9fns5iz.png"
+  },
+  {
+    "nameZh": "金属粉末",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "制作剪刀时产生的金属粉末，可制烟花。"
+  },
+  {
+    "nameZh": "金丝灯笼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": ""
+  },
+  {
+    "nameZh": "金元宝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "大户人家就算丢了一块金元宝也完全不会在意"
+  },
+  {
+    "nameZh": "经书",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/03/6ayjfnbr6je4vip8q9293ulluq7pbfm.png"
+  },
+  {
+    "nameZh": "精心准备的食材",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "令人垂涎欲滴",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/ad/tmktwck1iszxejqldtf7cet1rqy69s9.png"
+  },
+  {
+    "nameZh": "精制皂角",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "去污第一名",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/38/8cmakip2n7f32qj7f062eloxkx1wq73.png"
+  },
+  {
+    "nameZh": "井水",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集、互动",
+    "descZh": "凉凉的，有点甜",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e0/ik74q8u4lr0z42ebnm5ho5609j6gcz1.png"
+  },
+  {
+    "nameZh": "九月九的井水",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "白居易对酿酒用水非常讲究",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/85/qo6ztfb4587vo01shkihp2aggyi7nrv.png"
+  },
+  {
+    "nameZh": "韭菜",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "雨后的韭菜似乎更加青翠可口",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/24/qy1g0oms9s3j3q993ccb6ypblcoo7j9.png"
+  },
+  {
+    "nameZh": "酒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "少饮怡情，多饮伤身",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/36/h1se1kccvuk2bwfzm3fg964yx3waql6.png"
+  },
+  {
+    "nameZh": "酒曲",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/81/2d5cy18padtfoli1tqvjxqvfxpm09r2.png"
+  },
+  {
+    "nameZh": "菊花茶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "清热去火",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ec/4k5cfzbmfusexj9uxkd8rabmsypghzh.png"
+  },
+  {
+    "nameZh": "菊花茶叶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "浅黄的花叶，可以冲茶。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/ff/scf1arff1jy0mgld9m99trocuk8r2cj.png"
+  },
+  {
+    "nameZh": "绝美桃花树",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "thien",
+    "obtainZh": "任务",
+    "descZh": "一棵长在岛上的桃花树",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1d/l0swblbxgqnpht8fl14gcmk29k1k2a8.png"
+  },
+  {
+    "nameZh": "刻字砖·白蛮",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "上面刻着蛮和白",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/19/7ifhdml496u3dqb26b0q98h4d7ng8ps.png"
+  },
+  {
+    "nameZh": "刻字砖·蛮",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "上面刻着一个蛮字",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f8/5yz3uh1abhntvr5hgiy2nfxwvhw0mcg.png"
+  },
+  {
+    "nameZh": "空白的月老牌",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "等待恋人刻字",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a1/fov8e1ergkwcxgt9bdohjt9z87nhxjz.png"
+  },
+  {
+    "nameZh": "空盘子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一只光洁圆润的菜盘",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ef/ai3sgjjgnlwmghqaskky9cywn49feld.png"
+  },
+  {
+    "nameZh": "扣肉",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "香喷喷的扣肉",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/53/gfzyls3v9ug2mzq9jhb6h15vrztps1o.png"
+  },
+  {
+    "nameZh": "枯枝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "干枯的树枝，没有一片叶子",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f6/sj64p6g9tczv2ac1l9hrfkno1y4rjck.png"
+  },
+  {
+    "nameZh": "昆曲戏服",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "穿上便可体验戏中人生"
+  },
+  {
+    "nameZh": "蓝色绸缎",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "蓝色的绸缎",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cf/mvelbvk2sz0imctgegvhnxav6j6dv44.png"
+  },
+  {
+    "nameZh": "蓝色螺钿材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "上等的螺钿材料，十分珍贵。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1d/4lu7ym5s0r8y39994pi62liquciux8z.png"
+  },
+  {
+    "nameZh": "蓝色珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ec/lvhm6a1fyuxsyefjnwnn40tuvo9bpmw.png"
+  },
+  {
+    "nameZh": "老曹的回忆",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "「我答应过孩子他娘，不让小胜入船行。」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fd/pst33fmppydbpawmtnih8hz8c5y7ada.png"
+  },
+  {
+    "nameZh": "老顾的分析",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "「若不是人为破坏，断口绝不可能这样齐整。」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/48/sfo2tnekvu3bcyycp6a86udlk5c397e.png"
+  },
+  {
+    "nameZh": "梨花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "千树梨花千株雪",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5f/d1u8sjud2tic7gm55wnzqa0qat8vy5o.png"
+  },
+  {
+    "nameZh": "梨花木招牌",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "老板一咬牙用最好的木料打了招牌"
+  },
+  {
+    "nameZh": "礼服",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/30/f5ott2hwuv3ukin74tv24jasp1j1fvr.png"
+  },
+  {
+    "nameZh": "李师师的风筝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "李师师的风筝"
+  },
+  {
+    "nameZh": "李昀的药",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "能缓解李昀不适的药",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/15/m6ekl0xzwiba2kfs7zi7uo1gelvpomv.png"
+  },
+  {
+    "nameZh": "李昀家内屋钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "一个钥匙一把锁",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2c/ahfc2nykuz9juuyah06tbcmlnzcpf9l.png"
+  },
+  {
+    "nameZh": "鲤鱼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "一种常见的淡水鱼",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a2/pb711ae3a2aq6ybkklw3furdcl1m6hd.png"
+  },
+  {
+    "nameZh": "丽丽的风筝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "丽丽的小风筝"
+  },
+  {
+    "nameZh": "荔枝香",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一种非常受欢迎的胭脂色号",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/01/6oshi3z9qznvb5kxw89jgb0owivlz4o.png"
+  },
+  {
+    "nameZh": "连翘入暮",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "一款黄色香粉，散发连翘清香。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a0/i8bffqa2d4ud5k7sfkvfw7kmuff1t5c.png"
+  },
+  {
+    "nameZh": "连翘入暮方",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "五份连翘，五份梨花，一份百年老木",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/35/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "莲藕",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "藕断丝连",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2f/cmf9lfd7ofczouddhaenh5f0bil0huf.png"
+  },
+  {
+    "nameZh": "莲蓬",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "小蛮靠它攒出了求学的费用",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/62/6i0sqqhet0avzsivo4n6wfjcz5skyr3.png"
+  },
+  {
+    "nameZh": "莲子心",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "一味安神的中药",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8f/9ls6n8ulq7dqps42q7lncvlcob7p4t6.png"
+  },
+  {
+    "nameZh": "凉茶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "一杯醒酒，两杯开胃。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/16/a7o2ayn7rv1p4aejry92nxhvaxmp6su.png"
+  },
+  {
+    "nameZh": "菱角",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "新鲜的菱角令人垂涎三尺",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fe/dwh1hg7xywmae7emvcoiulncetcm9ph.png"
+  },
+  {
+    "nameZh": "零花钱",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "守财鬼从牙缝里抠出的钱！"
+  },
+  {
+    "nameZh": "流萤灯笼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "一闪一闪，流萤的光。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/94/0dkau8v5rezb6cm41v7g60b6mdkgo7q.png"
+  },
+  {
+    "nameZh": "龙井茶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "杭州特产，走亲访友的送礼佳品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d2/o3u1dv9an0oxm66jeu1hwfgk1h7kzmy.png"
+  },
+  {
+    "nameZh": "龙门泉水",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "清泉汩汩",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c1/ltmney82p0482zz4ejaz2m1bxa9h796.png"
+  },
+  {
+    "nameZh": "龙虾",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "张牙舞爪的珍贵食材",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/16/8m36s0q1q5j6qi5nrptncsol1s7l6x8.png"
+  },
+  {
+    "nameZh": "路边野果",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "味微酸，可以解渴",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a5/n87f24quiagz3owi206yhvoaso7sfik.png"
+  },
+  {
+    "nameZh": "绿茶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "龙井，明前新茶。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/7c/8bfv56mtfph8g7ezrjee60arz4gmkk7.png"
+  },
+  {
+    "nameZh": "绿茶茶叶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "散发淡淡茶香的绿茶叶",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3f/eniwv7k0ow1thjljs3d5e5to8ib2wil.png"
+  },
+  {
+    "nameZh": "绿色螺钿材料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "上等的螺钿材料，十分珍贵。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ec/3xuxpfubzs3kdultxmfe1n6q0jc6dj4.png"
+  },
+  {
+    "nameZh": "绿色珍珠",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9a/g6xvkrvoucfz9imj0078h825xv8z00o.png"
+  },
+  {
+    "nameZh": "乱红飞",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "一种特殊香粉，由扬州所有红色花朵制成。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6c/8a3mq6x92b3l9izvcfyd1lojk5so99t.png"
+  },
+  {
+    "nameZh": "螺钿",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/ca/d6hz96dqn45hktnzbsdmrfoo3pa8c9b.png"
+  },
+  {
+    "nameZh": "麻绳",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "任务",
+    "descZh": "一根结实的麻绳",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/31/6ziipvyitrc6u31g55elc4ihmir7cnl.png"
+  },
+  {
+    "nameZh": "马靴",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fe/1n26h9aprr2mql2nsgvyudblcehzai5.png"
+  },
+  {
+    "nameZh": "麦小满的陈述",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "「我每天都会检查船只，那蓬索昨日还是好好的。」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/91/ii7rghwudrb10zay1t4wvmhkvn4azbd.png"
+  },
+  {
+    "nameZh": "毛竹",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "翠碧长青，可制物，可生笋",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4f/khz9r3tmllx11ho5nn0dv5n50p4pxy6.png"
+  },
+  {
+    "nameZh": "毛竹米",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易、采集",
+    "descZh": "毛竹米，可用于种植毛竹。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/df/p5x1sua9nze40wmora2n9725qlfihtt.png"
+  },
+  {
+    "nameZh": "梅干菜",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6e/eveucnaxhlnzefujy30362k1l5zn8ua.png"
+  },
+  {
+    "nameZh": "梅花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "美丽的梅花。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/98/qputrb3sh1xib2oyv5m1lql1obgbkui.png"
+  },
+  {
+    "nameZh": "每日运势",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "随机成为上上签或下下签",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/fe/9c4nlnnopfqf8mbx334g50qtwqsv5eh.png"
+  },
+  {
+    "nameZh": "美味果子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "不是每一颗果子都是美味果子",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e9/pqa9uv5i2c9lzhr9p9m89lkn2rfrt6o.png"
+  },
+  {
+    "nameZh": "迷榖木",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "佩戴它能让旅人不再迷路",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/25/o2ef1ev4jnttarmzwpfk0pwcdgo99og.png"
+  },
+  {
+    "nameZh": "迷榖枝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": "佩戴之后，不再迷路。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/18/h7909z3dlgfdecj04ypgererqsf139k.png"
+  },
+  {
+    "nameZh": "蜜桂花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "甜滋滋，香喷喷，每年秋天才有的花蜜。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/66/3d9bb221nj1de8bl0egqhwkm3wlyk78.png"
+  },
+  {
+    "nameZh": "棉花",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/55/mqp2s6hnw09s2d57dbla4pppvchya9s.png"
+  },
+  {
+    "nameZh": "面粉",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "纯手工碾磨",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/99/l9vpgtsllgg7rns5rszmpq1vz89tvsi.png"
+  },
+  {
+    "nameZh": "面具",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "一个摊戏技人落下的面具",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/88/41iy0125xjse1a60wsxdvs6non27hv3.png"
+  },
+  {
+    "nameZh": "描金笺",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "一种描绘有金花的书笺",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/00/2urnnxossmhto6l8qyg5oykj9fns5iz.png"
+  },
+  {
+    "nameZh": "妙手巧巧的荷包",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "巧手妙妙亡夫送给她的第一份礼物"
+  },
+  {
+    "nameZh": "名家真迹",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "互动",
+    "descZh": "出自名家之手，每一幅都价值连城。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1e/9uprw7hr9jv9bl5s0w6kcsgrjpdugcv.png"
+  },
+  {
+    "nameZh": "明瓦",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bc/sc8zs1y7roo6pc4bsl44ctcluzhij8h.png"
+  },
+  {
+    "nameZh": "磨喝乐",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c8/7ur7wmbkwflgscqballpgd6a92308lh.png"
+  },
+  {
+    "nameZh": "抹布",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "除尘专用",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/64/ko208tf578v4g35nqhs5u5xl0dt19gb.png"
+  },
+  {
+    "nameZh": "墨斗",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "木工专用",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f8/awdzzcastka4ps4zjn63axuyt288wkn.png"
+  },
+  {
+    "nameZh": "牡丹红",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "非常漂亮的颜料，用于祭祀女娲的用品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/6b/035bf24ovoiu3z3iss3kh7v4or8u7le.png"
+  },
+  {
+    "nameZh": "牡丹花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "国色天香",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/14/cgwjp2rmm5g3bzmt6tlk79jqve9bm7c.png"
+  },
+  {
+    "nameZh": "木板",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/95/1ya1qoujwltvy0vynimykmyqf3pb230.png"
+  },
+  {
+    "nameZh": "木板鞋",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/ad/5dakszukagn7451ou3uu3q9g0h3xiqn.png"
+  },
+  {
+    "nameZh": "木杈",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "唐家常给婉儿做的信物",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/da/jrh45q67f67mtffxjoul3mxy23qpsy0.png"
+  },
+  {
+    "nameZh": "木柴",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "生火必备！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c1/5wjbrgov5duilnoc8hprf48d6ncvh0b.png"
+  },
+  {
+    "nameZh": "木雕",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b8/juf9jpsozmj3vogcqttqbus3vtggudu.png"
+  },
+  {
+    "nameZh": "木拐杖",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "唐家常为儿子唐啸康所做",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/2a/onv076sx150haglhrd4pjdfu01uyx2f.png"
+  },
+  {
+    "nameZh": "木料",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集、互动",
+    "descZh": "成材的木头，大概是有用的",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9f/nj2mu2yono4mumvtm29xxir2ib2glff.png"
+  },
+  {
+    "nameZh": "木梳",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": ""
+  },
+  {
+    "nameZh": "木炭",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/ba/q3r7bd027qec2zfvh2b6z7xvvsap5jf.png"
+  },
+  {
+    "nameZh": "木条",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "制作水桶必备材料",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/dc/q2fskitlbzskfqraamnp6pis4m7kp21.png"
+  },
+  {
+    "nameZh": "木桶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易、互动",
+    "descZh": "一只结实耐用的木质水桶",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/06/t0dzv0j25b5uy3qtgsf4loth44icqnf.png"
+  },
+  {
+    "nameZh": "木鱼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": "住持终于有木鱼了！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/86/3vn11wbbkb0ot0mq958xjc51vv4xh8c.png"
+  },
+  {
+    "nameZh": "木制棋盒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "金木匠精心打制",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/96/3r1iw7dd91gny5cs3ojh1wjynkvjjsi.png"
+  },
+  {
+    "nameZh": "木制棋盘",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "金木匠精心打制",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/27/oj9ikhvwnhor9hs72zdn5or71f8npn3.png"
+  },
+  {
+    "nameZh": "木质棋盒",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "金木匠精心打制"
+  },
+  {
+    "nameZh": "木质棋盘",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "金木匠精心打制"
+  },
+  {
+    "nameZh": "木质书签",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "小蛮非常用心削制而成的书签",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/0c/3so550mbvkfpa48ghmwka4tuzzoitpi.png"
+  },
+  {
+    "nameZh": "内屋钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "开门！",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5e/ahfc2nykuz9juuyah06tbcmlnzcpf9l.png"
+  },
+  {
+    "nameZh": "泥土",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "随处可见的泥土",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3b/q200zcj06ife2ae2dsqv0sjbtuqohxr.png"
+  },
+  {
+    "nameZh": "年历",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3e/3lvkcg8p3c3fwq2ty83gfg6d89tochy.png"
+  },
+  {
+    "nameZh": "黏土",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/14/9c28rvsxddt1nyevlpz8w07azuu63gd.png"
+  },
+  {
+    "nameZh": "弄堂钥匙",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "开门专用",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/21/2qkxo7oyaakw3zj4gd4yj6j18s2suou.png"
+  },
+  {
+    "nameZh": "糯米",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "可以做很多好吃的小点心",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a3/oxbpd8hf0lgo19csa907k00nybk1mps.png"
+  },
+  {
+    "nameZh": "糯米粉",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "纯手工碾磨",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cb/tum19fijfu5pcb5a4cuhxfgpqn861mk.png"
+  },
+  {
+    "nameZh": "藕浆",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "磨得细细的藕浆",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/31/1thxmf21gsu2axqeyn1yrmls91ja1e6.png"
+  },
+  {
+    "nameZh": "爬树梯子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "爬树专用"
+  },
+  {
+    "nameZh": "盆景",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f6/l8lmgvpuinsh591w0hu04r5y6eqe9yr.png"
+  },
+  {
+    "nameZh": "蓬索断口",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "断口整齐，像是被利器切断。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/db/o6tsen4gx8urbxfqyf3li7m1v5nphj9.png"
+  },
+  {
+    "nameZh": "飘落的桃花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "桃花片片似春风",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a3/6scoebflv6y0edtpz1u2pdchkty8b8r.png"
+  },
+  {
+    "nameZh": "平平无奇竿",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "初学者必备",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3f/s5dn8fq2j9d3hw6u1w4egkqcee70ga0.png"
+  },
+  {
+    "nameZh": "破烂衣服",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "昔日身上衣",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5d/g87hhvl1yluzd592did2k8beuzxnq53.png"
+  },
+  {
+    "nameZh": "破衣服",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "没人要的破衣服",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/99/4fzlp0j9t4rzoqcy5t1puijzxihlx7b.png"
+  },
+  {
+    "nameZh": "普通绸缎",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "成色一般的绸缎",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/54/kidubrwp84dtg3gno0va3oozovhgt7p.png"
+  },
+  {
+    "nameZh": "七年前的消息",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "多年前的消息，其中有些熟悉的名字。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a0/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "漆器",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/83/rmx1qv59i5mv8s04032tgtweanubdrz.png"
+  },
+  {
+    "nameZh": "千山白",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "一种特殊香粉，由扬州所有白色花朵制成。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b8/0c77fnt0osgf9w24i77jsg36tledpwl.png"
+  },
+  {
+    "nameZh": "铅粉",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "铅磨成的黑色粉末"
+  },
+  {
+    "nameZh": "钱袋",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "所有人都想装满它"
+  },
+  {
+    "nameZh": "翘头履",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/00/m1ev0qgq7jdxs9bs7yr7ona8rb9skps.png"
+  },
+  {
+    "nameZh": "切割好的玉石",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "切割成块，方好琢磨美玉。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f4/jirth5rmp516phbahcaqucuaetc8oz0.png"
+  },
+  {
+    "nameZh": "青菜豆腐汤",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "有白玉翡翠汤的美名",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/3a/aun6smnxr3h37pn33l44sdp0ofl12jw.png"
+  },
+  {
+    "nameZh": "青瓷茶盏",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "贵重物品，烦请驿差轻拿轻放。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1a/nhzri1n5iub5c5qepayqfy676h6x2bf.png"
+  },
+  {
+    "nameZh": "青花蓝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "非常漂亮的颜料，用于祭祀女娲的用品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/9d/4lruifvlzvcy0k1m91jaz3yhuaxlndb.png"
+  },
+  {
+    "nameZh": "青色绸缎",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "一块绸缎也有自己的故事",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/23/3z9uy5p78yhoegu5bkv9iwbuknvncat.png"
+  },
+  {
+    "nameZh": "青鱼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "互动",
+    "descZh": "鲭",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/30/fea7gu6o7ijsiza9moqnygeg0umpr2g.png"
+  },
+  {
+    "nameZh": "清理工具",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "可用于清理杂物，但无法保证干净。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ee/9u485m4u8kv2c7awb0vodwwxceruhg4.png"
+  },
+  {
+    "nameZh": "清晰的漕船线索",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "「七年前，泊在扬州漕船的码头神秘失火……」",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e6/a22egfhxm66ziak4mrn4cw6v9p6dirh.png"
+  },
+  {
+    "nameZh": "清粥",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "阿和特地为大家熬的粥"
+  },
+  {
+    "nameZh": "晴山蓝",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "非常漂亮的颜料，用于祭祀女娲的用品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/37/it8cq5givbu4jfllk7d2jvatyjaw516.png"
+  },
+  {
+    "nameZh": "琼花玉树",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一款粉色香粉，散发百花甜香。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b0/szrn10590xdf82try3y40fszdsr41ia.png"
+  },
+  {
+    "nameZh": "琼花玉树方",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "琼花、连翘、山茶花，杜鹃花各五份",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/08/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "热茶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "一杯热茶，温暖身心。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ef/8ym6prx5lcb2etja8r8ufztaoq3fvxt.png"
+  },
+  {
+    "nameZh": "肉包子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "可以吃，也可以用来打狗",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c9/faoptfjex1zk3tx9fw12xzqjqmhhjle.png"
+  },
+  {
+    "nameZh": "肉类",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d2/rp1jgo51e3be9jw759p3ksop7naskqv.png"
+  },
+  {
+    "nameZh": "儒服",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "读书人的常服，文星狸的最爱。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/af/a6qi8823ive5iv6npx5uf07f07jnpbg.png"
+  },
+  {
+    "nameZh": "润喉草",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "墓园特产，别无分装。"
+  },
+  {
+    "nameZh": "三黄膏",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "主要成分为黄柏、黄苓和黄连，故称三黄膏",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/49/blq9m407ldsxfebtxph6588x3eglhez.png"
+  },
+  {
+    "nameZh": "三黄药材",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "黄柏、黄苓和黄连。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d3/7vp1wbedgbsdiddlzp2w5e9vm2mscwc.png"
+  },
+  {
+    "nameZh": "散落的文件",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "报房里不一定有很多逸事，但一定有很多纸。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/72/k50311x0lnx7sl3l2ia2hz50ojqezhi.png"
+  },
+  {
+    "nameZh": "桑树苗",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "桑树苗，可用于种植桑树。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c0/cxf4sj4evb57agjb015v9xpf2osf2pk.png"
+  },
+  {
+    "nameZh": "桑叶",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "蚕宝宝的食物",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/62/52ib35to8c5knxxhmoogt8jt5ewage0.png"
+  },
+  {
+    "nameZh": "扫雪铲",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "细细一闻，果有艾香扑鼻。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cd/18yd9mdsjqzova07fo4un4dtlfd8we0.png"
+  },
+  {
+    "nameZh": "纱布",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "上等纱布",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/51/m9ut07zeyf5fzfst4m6e4aqox9yl3s3.png"
+  },
+  {
+    "nameZh": "山茶花",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "美丽的山茶花",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/12/7e1988k745vcreyo4ano5f03fssxu56.png"
+  },
+  {
+    "nameZh": "山地剥卦",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "宜谨慎，不宜冒进。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/0b/824buq3resruxr0m3ozean2mnxppp23.png"
+  },
+  {
+    "nameZh": "山风蛊卦",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "倘若冷静，尚有一线生机。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f0/ieshaeuvyw76qj6z87e9lh032e1dzrr.png"
+  },
+  {
+    "nameZh": "山莓",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "酸酸甜甜，没有小动物能拒绝。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c4/95osm8vleqo4tki7cu8edo7of79726j.png"
+  },
+  {
+    "nameZh": "善酿酒",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e2/bwcksww67rgukjlw6adtudynyv22uhw.png"
+  },
+  {
+    "nameZh": "上好黄金",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "不怕火炼的真金",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/0d/27r511z9c7uy4vd5puq4rq7bc4vx2bb.png"
+  },
+  {
+    "nameZh": "上上签",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "交易",
+    "descZh": "记载了今日运势的签纸。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/23/odvq69r86b489887vimt2wcfirxcso6.png"
+  },
+  {
+    "nameZh": "烧鲤鱼",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "要是没刺就更好吃了",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cd/cg8r1huo5cd6ksatnmbgv5z68zm693a.png"
+  },
+  {
+    "nameZh": "韶箫",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "hau",
+    "obtainZh": "",
+    "descZh": ""
+  },
+  {
+    "nameZh": "歙石",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/68/47xz6khbujeeibw0mevhy8d4b7kt6zr.png"
+  },
+  {
+    "nameZh": "歙砚",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1f/ruskj2remeagb5umr1mcwdkedce1gab.png"
+  },
+  {
+    "nameZh": "深红杨梅",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "互动",
+    "descZh": "江南雨，熟杨梅。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8e/soeri74yuzg1u0qsaw8uj6not5dw58q.png"
+  },
+  {
+    "nameZh": "深衣",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/89/5ldcgjircsra9bpni9s7fjoxg6j3fx2.png"
+  },
+  {
+    "nameZh": "深竹青",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "非常漂亮的颜料，用于祭祀女娲的用品。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/49/gi388uq9fybaf7ei0iukby0dgbexfy4.png"
+  },
+  {
+    "nameZh": "神臂弓",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "采集",
+    "descZh": "执念鬼心心念念要给恩人的礼物！"
+  },
+  {
+    "nameZh": "生漆",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/ba/9ev7b1m6d5cxrgpj404g9tw0ze21067.png"
+  },
+  {
+    "nameZh": "绳索",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "khanh",
+    "obtainZh": "",
+    "descZh": "一条很粗很粗的麻绳。"
+  },
+  {
+    "nameZh": "十年前的消息",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "久远的信息，很多字已看不清。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a2/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "十五年前的消息",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "古早的信息，缺页严重。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/98/tbqivn81cmkgnw60ajzt63rpbci9c3k.png"
+  },
+  {
+    "nameZh": "石雕",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cb/czp1ot3dvctn17vcn5ku5mz6kxycv18.png"
+  },
+  {
+    "nameZh": "时兴描金笔",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "交易",
+    "descZh": "下笔如有神",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5b/1sp10tbz1cktk5songeu0th4evqcwmf.png"
+  },
+  {
+    "nameZh": "柿子",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "又大又糯的柿子。据说杏花酒楼会用财见贴交换这些柿子。",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/95/kp69r92igqv8uwcinuax4yshi36z6k1.png"
+  },
+  {
+    "nameZh": "书本",
+    "kind": "exploration",
+    "categoryZh": "探险",
+    "rarity": "si",
+    "obtainZh": "采集",
+    "descZh": "里面没有黄金屋，只有字。"
+  },
+  {
+    "nameZh": "蔬菜",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b8/8od7yxm2cpls4h8wlbiu57lajzarg7o.png"
+  },
+  {
+    "nameZh": "丝绸",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/50/ks3jq7axgfomusqwbb1ua65vgfnmzdi.png"
+  },
+  {
+    "nameZh": "粟米",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/76/63mqka75uehgmws44q54cv08suf1cmw.png"
+  },
+  {
+    "nameZh": "铁板",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/13/9xjd80cbza60xx1oanivtwo0xpcygc3.png"
+  },
+  {
+    "nameZh": "铁锅",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/21/fzzwbwgk5kpf7zeuf0kqh4slfr15tf7.png"
+  },
+  {
+    "nameZh": "铁矿",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/58/plmqmfbz4tyoff7043ud4slraly2ed3.png"
+  },
+  {
+    "nameZh": "桐油",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/f4/nn29kj9gffv8seyzirf5zuqeuhaik8g.png"
+  },
+  {
+    "nameZh": "铜板",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/ca/mxws65hdw50e7lp5ny4rj5aaw0gg682.png"
+  },
+  {
+    "nameZh": "铜镜",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4b/glx7mxl0al7nkkg1mcjl6ouc6hqfwr1.png"
+  },
+  {
+    "nameZh": "团扇",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/0/0e/blt0jb4hsnt6cd4n0ywirg76k5umm0i.png"
+  },
+  {
+    "nameZh": "汪笔",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/9/93/jgb90d4x2ufh4bqrwyx1ef5mjtnk3wb.png"
+  },
+  {
+    "nameZh": "乌毡帽",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1b/scq2wy453jl6q7sfip8e8lmrznw1aj8.png"
+  },
+  {
+    "nameZh": "戏服",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/6/69/aj2tl5y8svh4su7mou1z3h0z6zn2meg.png"
+  },
+  {
+    "nameZh": "香粉",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/2/27/8d7vsxpjuaob5nprssv6kvxy2ckzlgf.png"
+  },
+  {
+    "nameZh": "香囊",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d4/o0qifvi35sw6thpffzedu7hcldc85ow.png"
+  },
+  {
+    "nameZh": "胭脂",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/eb/tl5xx549t1ghoqvakduw92btw20dcnz.png"
+  },
+  {
+    "nameZh": "盐",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1d/1npp7ni2w7em55k6jamrfdtp2cnnwgm.png"
+  },
+  {
+    "nameZh": "羊毛",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/d8/bf6mgqb4zgg1qf33njfzlkz9y92y7qc.png"
+  },
+  {
+    "nameZh": "羊毛靴",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c8/71oke9squw4rimqpx2dg59sfv0rg9rb.png"
+  },
+  {
+    "nameZh": "璎珞",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e2/5sfh0i8h2vpjc830uw36283lies36em.png"
+  },
+  {
+    "nameZh": "油灯",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/7/71/8mnt64bjjwqg6fwc6vrbl6ena25n6nv.png"
+  },
+  {
+    "nameZh": "油墨",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/d/db/h9t1q4qb4ona5mhpmyehizevxh2mum1.png"
+  },
+  {
+    "nameZh": "油纸",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ef/dhmqszvflhjx6skq0h6zrr185zabu27.png"
+  },
+  {
+    "nameZh": "油纸伞",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/82/omgpesyqwnszs1w6hdtwa7tttyrp3un.png"
+  },
+  {
+    "nameZh": "鱼干",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8c/hsmetjaz1q7remuiad5ltbvhg80agd2.png"
+  },
+  {
+    "nameZh": "渔获",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/4/4f/7bqvksqw7b0sgg10r1b8p8ie2k0bmen.png"
+  },
+  {
+    "nameZh": "渔网",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bc/ttkpacwxkentaz1l2dtj6qstmcrv6ay.png"
+  },
+  {
+    "nameZh": "玉佩",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/52/5589u9tlkksrhjh5jw9pkqo8e2klq0j.png"
+  },
+  {
+    "nameZh": "玉器",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/59/mj6010oi50tk4h1d7oemm0rj90jto5z.png"
+  },
+  {
+    "nameZh": "玉石",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/b8/e9xhaqyp8m180w4egrvj9l6hoxlddki.png"
+  },
+  {
+    "nameZh": "元红酒",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/3/35/5kxx41pofq0czlu231187f7rmnh4jgg.png"
+  },
+  {
+    "nameZh": "原木",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/e0/glguz16v7kufmils0v16yqxe643wqwt.png"
+  },
+  {
+    "nameZh": "越瓷",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/1c/sj6aivh9m0vm5qcmj6kmyymv722bftp.png"
+  },
+  {
+    "nameZh": "云巾",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/cf/ows1rcu1t92mdk00ko29hwj4c6ff0i7.png"
+  },
+  {
+    "nameZh": "云锦",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/f/ff/jyb9x4b8t9niidzy52filmdb5bufx1f.png"
+  },
+  {
+    "nameZh": "折扇",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/e/ea/958v25byca7a856razwlpyz9ut2c31a.png"
+  },
+  {
+    "nameZh": "纸",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a1/dj57m78sxyiqfb3er7cv9ejuafowxwn.png"
+  },
+  {
+    "nameZh": "竹编",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/8/8c/bpic5dbrg6zdtc8zefrp714b6873mx3.png"
+  },
+  {
+    "nameZh": "竹雕",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/c/c2/1sgafz7jsflqn03qjtpc9zi4uuxw8gj.png"
+  },
+  {
+    "nameZh": "竹子",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/1/18/q0su03pa3w9losz8n5q6gfyemkpoxuo.png"
+  },
+  {
+    "nameZh": "苎麻",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/5/5f/46nbqwrdpz9xrmwgklwl97u8f0fsah5.png"
+  },
+  {
+    "nameZh": "砖雕",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/b/bb/ry4quq91yw03zmlcfy0ua71jihp9yn2.png"
+  },
+  {
+    "nameZh": "䯼髻",
+    "kind": "product",
+    "categoryZh": "产品",
+    "rarity": "si",
+    "obtainZh": "",
+    "descZh": "",
+    "imageUrl": "https://patchwiki.biligame.com/images/jiangnan/a/a2/4kdympspl5zhzh36t6dfr8e85gucp3y.png"
+  }
+]
